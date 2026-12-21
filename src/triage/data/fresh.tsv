@@ -1,0 +1,37 @@
+category	priority	lang	text
+billing	normal	en	The price in my confirmation email is higher than the one shown in the app
+billing	urgent	en	my bank called about a payment to your shop that I didn't authorise, what is going on
+billing	low	en	can I use two gift cards on one order?
+billing	normal	es	No me ha llegado la factura del pedido de la semana pasada
+billing	urgent	es	Me han cargado 400 euros y no reconozco esa compra
+billing	normal	en	Got refunded for the wrong item, I returned the shirt not the trousers
+delivery	normal	en	The parcel has been 'in transit' for 9 days, is it lost?
+delivery	low	es	¿Puedo recoger el pedido en un punto de recogida?
+delivery	normal	es	El repartidor dice que no había nadie pero yo estaba en casa todo el día
+delivery	urgent	en	It's insulin supplies and the delivery failed twice, I need them by tonight
+delivery	normal	en	My parcel went to my old address even though I updated it before shipping
+delivery	low	en	Which courier do you use for Ireland?
+returns	normal	en	I'd like to swap these trainers for a size 9
+returns	normal	es	Quiero devolver un abrigo, ¿me reembolsáis también el envío?
+returns	urgent	en	The kettle's handle snapped off and boiling water went everywhere, my hand is burnt
+returns	low	es	¿Puedo devolver algo comprado en rebajas?
+returns	normal	en	Return was approved a month ago and still nothing back
+returns	normal	es	Cancelad mi pedido por favor, me he equivocado de talla
+account	normal	en	Reset link says it has expired every time I click it
+account	urgent	en	I'm getting login alerts from another country, I'm not travelling
+account	low	es	¿Cómo cambio el idioma de la cuenta?
+account	normal	es	Quiero cerrar mi cuenta definitivamente
+account	normal	en	my saved addresses vanished from my profile
+account	urgent	es	Alguien ha usado mi cuenta para pedir cosas con mi tarjeta guardada
+technical	normal	en	Every time I try to upload a photo for my review the page freezes
+technical	urgent	en	Nobody can pay right now, card payments fail for everyone in our office
+technical	low	en	The footer links overlap on small screens
+technical	normal	es	La app se queda cargando y no pasa de la pantalla de inicio
+technical	normal	es	No puedo aplicar el código promocional, da un error raro
+technical	low	es	El botón de compartir no funciona en el móvil
+other	low	en	Do you sponsor local sports clubs?
+other	normal	en	I'd like to speak to a manager about the way an agent spoke to me
+other	low	es	¿Tenéis catálogo en papel?
+other	low	en	Any plans for a loyalty programme?
+other	normal	es	Somos una tienda y queremos revender vuestros productos
+other	low	en	Thanks for sorting my issue so fast last week

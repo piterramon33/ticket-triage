@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "triage"
+version = "0.1.0"
+description = "Support ticket triage: category and urgency with calibrated confidence, a human queue for the rest, and grounded reply drafts."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "piterramon33" }]
+requires-python = ">=3.11"
+keywords = ["support", "ticket-classification", "triage", "scikit-learn", "human-in-the-loop"]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pydantic>=2.7",
+    "scikit-learn>=1.5",
+]
+
+[project.optional-dependencies]
+# Writes reply drafts with Google Gemini instead of templates.
+gemini = ["google-genai>=1"]
+dev = ["pytest>=8.0", "httpx2>=2.0", "google-genai>=1"]
+
+[project.scripts]
+triage = "triage.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/triage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

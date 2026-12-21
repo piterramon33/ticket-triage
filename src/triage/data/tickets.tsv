@@ -1,0 +1,191 @@
+category	priority	lang	text
+billing	urgent	en	I was charged twice for order #48213, $189.99 taken two times from my card. Please refund one of them asap
+billing	urgent	en	There is a charge from Lumen Market on my statement and I never ordered anything. Is my card being used by someone else??
+billing	normal	en	Can I get an invoice with my company name and VAT number for my last purchase?
+billing	normal	en	My discount code SPRING15 was not applied at checkout, I paid full price
+billing	normal	en	Why was I charged a shipping fee? The site said free shipping over $50 and my cart was $62
+billing	low	en	Do you accept PayPal or only cards?
+billing	normal	en	I got charged the wrong amount, the item was on sale for 24.99 but I paid 34.99
+billing	urgent	en	you took 3 payments for the same order and now my account is overdrawn. I need this fixed today
+billing	normal	en	How long does a refund take to appear on my credit card? It has been 6 days
+billing	low	en	Is it possible to pay in installments?
+billing	normal	en	My gift card balance shows $0 but I only used $20 of a $50 card
+billing	normal	en	I need a copy of the receipt for order 51190 for my expenses report
+billing	urgent	en	Unauthorized purchase on my account last night, 4 phones bought, not me!!! block it
+billing	normal	en	the tax on my invoice looks wrong, I am in Oregon and there is no sales tax here
+billing	low	en	Do prices include tax or is it added at checkout?
+billing	normal	en	Payment failed but the money left my bank account. Order says pending payment
+billing	normal	en	Can you change the billing address on an invoice that was already issued?
+billing	normal	en	pls send me invoice for order 50213, need it for my accountant
+billing	normal	es	Me cobraron el envío aunque el pedido superaba los 50 euros
+billing	urgent	es	Me han cobrado dos veces el mismo pedido, 120 euros cada uno. Necesito que me devuelvan uno ya
+billing	normal	es	Necesito una factura a nombre de mi empresa con el CIF, ¿cómo la pido?
+billing	low	es	¿Se puede pagar con Bizum?
+billing	normal	es	El cupón de descuento no se aplicó y pagué el precio completo
+billing	urgent	es	Aparece un cargo de vuestra tienda en mi tarjeta y yo no he comprado nada, creo que me han robado los datos
+billing	normal	es	Hace diez días que me confirmaron el reembolso y todavía no veo el dinero en la cuenta
+billing	normal	es	el importe cobrado no coincide con el del carrito, me cobraron 15 euros mas
+billing	low	es	¿Los precios llevan el IVA incluido?
+billing	normal	es	La tarjeta regalo dice que no tiene saldo pero solo gasté una parte
+delivery	urgent	en	My order was supposed to arrive yesterday for my daughter's birthday party TODAY and tracking hasn't moved in 4 days
+delivery	normal	en	Tracking says delivered but there is nothing at my door or with my neighbours
+delivery	normal	en	When will order #49921 ship? It has been processing for a week
+delivery	low	en	Do you ship to Canada?
+delivery	normal	en	The courier left my package in the rain and the box is soaked
+delivery	normal	en	Can I change the delivery address? I just moved and the order hasn't shipped yet
+delivery	normal	en	I received someone else's package, name on label is not mine
+delivery	normal	en	Only 2 of the 3 items arrived, the rest is missing from the box
+delivery	low	en	How much is express shipping and how fast is it?
+delivery	normal	en	tracking number doesnt work on the courier website, says not found
+delivery	urgent	en	The package contains medication I need and it is stuck at the depot, I run out tomorrow
+delivery	normal	en	The delivery driver was rude and threw the parcel over the fence
+delivery	low	en	Can I choose a delivery time slot?
+delivery	normal	en	My order shows shipped 10 days ago but the courier has no record of it
+delivery	normal	en	Can I pick up my order in store instead of home delivery?
+delivery	normal	en	Package marked as returned to sender, why? My address is correct
+delivery	normal	es	El seguimiento dice entregado pero no he recibido nada
+delivery	normal	es	Mi pedido lleva una semana en preparación y no se ha enviado
+delivery	low	es	¿Hacéis envíos a Canarias?
+delivery	urgent	es	Necesito el pedido mañana para una boda y el repartidor no aparece, el seguimiento no se mueve
+delivery	normal	es	Llegó la caja abierta y faltan dos productos
+delivery	normal	es	Quiero cambiar la dirección de entrega, el pedido todavía no ha salido
+delivery	low	es	¿Cuánto tarda el envío exprés?
+delivery	normal	es	El número de seguimiento no funciona en la web de la agencia
+delivery	normal	es	el paquete esta retenido en aduanas y no se que tengo que hacer
+delivery	normal	es	me llego un paquete que no es mio, viene con otro nombre
+returns	normal	en	I want to return a pair of shoes that don't fit, how do I start a return?
+returns	normal	en	The blender arrived with a cracked jug, I want a replacement
+returns	normal	en	I sent the return two weeks ago and still no refund, return tracking shows it was received
+returns	low	en	What is your return policy for sale items?
+returns	normal	en	Can I exchange the jacket for a bigger size instead of a refund?
+returns	urgent	en	The electric heater I bought started smoking when I turned it on. This is dangerous, other customers need to know
+returns	normal	en	Return label link gives an error, I can't print it
+returns	normal	en	The item is not as described, the photos show a wooden table and I got plastic
+returns	low	en	Do I have to pay for return shipping?
+returns	normal	en	I received the wrong color, I ordered blue and got green. I want the blue one
+returns	normal	en	you refused my return saying it's past 30 days but i received it 25 days ago
+returns	urgent	en	Kids toy came with a small loose battery inside the box, my son almost swallowed it
+returns	normal	en	Can I return just one item from a bundle?
+returns	low	en	How many days do I have to return something?
+returns	normal	en	My refund was for less than I paid, you deducted a restocking fee that was never mentioned
+returns	normal	en	I want to cancel my order and get my money back, it hasnt shipped yet
+returns	normal	en	cancel order 50877 please, ordered by mistake
+returns	normal	es	Quiero devolver unas zapatillas que me quedan pequeñas, ¿cómo lo hago?
+returns	normal	es	El producto llegó roto y quiero que me lo cambien por otro
+returns	low	es	¿Cuántos días tengo para hacer una devolución?
+returns	normal	es	Devolví el pedido hace tres semanas y todavía no me han reembolsado
+returns	urgent	es	El cargador que compré se ha derretido enchufado, casi se quema la casa
+returns	normal	es	La etiqueta de devolución no se puede descargar, da error
+returns	normal	es	Me enviaron otro color del que pedí, quiero el que elegí
+returns	low	es	¿La devolución es gratis?
+returns	normal	es	quiero cancelar el pedido, lo hice por error y aun no se ha enviado
+returns	normal	es	Me reembolsaron menos de lo que pagué y nadie me avisó de ninguna comisión
+account	urgent	en	Someone changed the email on my account and I can't log in anymore, I think I was hacked
+account	normal	en	I forgot my password and the reset email never arrives
+account	normal	en	How do I change the email address on my account?
+account	low	en	Can I have two accounts with the same email?
+account	normal	en	Please delete my account and all my personal data
+account	urgent	en	I got an email saying my password was changed but I didn't do it. My saved card is on that account
+account	normal	en	My account is locked after too many login attempts
+account	normal	en	I want to stop receiving marketing emails, unsubscribe link doesn't work
+account	low	en	how do I add a second delivery address to my profile?
+account	normal	en	Two step verification code never arrives by SMS
+account	normal	en	I want a copy of all the data you have about me (GDPR request)
+account	normal	en	My loyalty points disappeared from my account
+account	low	en	Is there a way to change my username?
+account	normal	en	can't log in with google anymore, it says account not linked
+account	urgent	en	There are orders in my account history I never made, shipped to an address I don't know
+account	normal	en	Merge my two accounts please, I have orders in both
+account	normal	es	Olvidé la contraseña y no me llega el correo para cambiarla
+account	urgent	es	Alguien ha entrado en mi cuenta y ha cambiado el correo, no puedo acceder y tengo la tarjeta guardada
+account	normal	es	Quiero que borréis mi cuenta y todos mis datos
+account	low	es	¿Cómo cambio el nombre de mi perfil?
+account	normal	es	Mi cuenta está bloqueada por demasiados intentos
+account	normal	es	No me llega el código de verificación por SMS
+account	normal	es	Quiero darme de baja de los correos de publicidad
+account	normal	es	Han desaparecido los puntos de fidelidad de mi cuenta
+account	urgent	es	Hay pedidos en mi cuenta que yo no hice y van a una dirección que no conozco
+account	low	es	¿Puedo usar la misma cuenta en el móvil y en el ordenador?
+technical	urgent	en	The checkout page is broken, I click pay and nothing happens. Tried 3 browsers
+technical	normal	en	The app crashes every time I open my orders on Android 14
+technical	normal	en	Images on product pages don't load, just grey boxes
+technical	low	en	The dark mode makes the prices hard to read
+technical	urgent	en	Your whole website is down, error 503 on every page
+technical	normal	en	Search returns no results for anything I type
+technical	normal	en	The size filter doesn't work, it keeps showing all sizes
+technical	normal	en	After the last app update I can't add items to the cart
+technical	low	en	Typo on the homepage banner, it says 'Spirng sale'
+technical	normal	en	The page keeps logging me out every few minutes
+technical	normal	en	Push notifications arrive for orders that are not mine
+technical	normal	en	ios app shows a blank white screen after login
+technical	urgent	en	The payment page shows other customers' names and addresses!!
+technical	normal	en	The wishlist button does nothing
+technical	low	en	Your app does not support landscape mode on tablets
+technical	normal	en	When I apply a coupon the page reloads and empties my cart
+technical	normal	es	La aplicación se cierra sola cuando abro mis pedidos
+technical	urgent	es	No se puede pagar, el botón de pagar no hace nada y tengo que comprar hoy
+technical	normal	es	Las imágenes de los productos no cargan
+technical	urgent	es	La web no funciona, sale error 500 en todas las páginas
+technical	normal	es	El buscador no devuelve resultados
+technical	low	es	Hay una falta de ortografía en la página de inicio
+technical	normal	es	Después de actualizar la app no puedo añadir cosas al carrito
+technical	normal	es	la pagina me cierra la sesion cada dos por tres
+technical	normal	es	El filtro de tallas no funciona
+technical	low	es	El modo oscuro hace que no se lean bien los precios
+other	low	en	Do you have a physical store in Chicago?
+other	low	en	Just wanted to say the customer service last week was amazing, thanks Maria!
+other	low	en	Would be great if you sold vegan leather shoes
+other	low	en	Are your products made in the EU?
+other	normal	en	I would like to become a supplier, who should I contact?
+other	low	en	Feature request: let me save carts for later
+other	normal	en	I'm a journalist writing about online retail, can I talk to someone from PR?
+other	low	en	When is the next sale?
+other	low	en	Do you have a student discount?
+other	urgent	en	I am contacting you from the police regarding a fraud investigation, we need information about an order
+other	normal	en	I want to file a formal complaint about how my case was handled
+other	low	en	Is the blue sweater going to be restocked?
+other	low	en	Are your gift cards valid in all countries?
+other	normal	en	Can I order 200 units for my company? Do you do wholesale?
+other	low	es	¿Tenéis tienda física en Madrid?
+other	low	es	Solo quería dar las gracias, el servicio fue muy bueno
+other	low	es	¿Cuándo empiezan las rebajas?
+other	low	es	Sería genial que vendierais tallas grandes
+other	normal	es	Quiero ser proveedor, ¿con quién hablo?
+other	normal	es	Quiero poner una reclamación formal por cómo me han atendido
+other	low	es	¿Vais a reponer el jersey azul?
+other	low	es	¿Hacéis descuento a estudiantes?
+other	normal	es	Necesito comprar 300 unidades para mi empresa, ¿hacéis precio al por mayor?
+billing	urgent	en	charged twice AND the package never arrived. want my money back
+delivery	normal	en	The item arrived broken and also late, I'm disappointed. When does my replacement ship?
+returns	normal	en	I returned the lamp but you charged me again for it?? check order 47712
+account	normal	en	I can't log in to check where my order is
+technical	normal	en	Tried to track my order but the tracking page gives error 404
+billing	normal	es	Me cobrasteis y después cancelasteis el pedido, ¿dónde está mi dinero?
+delivery	normal	es	No puedo entrar en la app para ver dónde está mi paquete pero el problema es que no llega
+returns	normal	es	Ya devolví el producto pero en mi cuenta sigue apareciendo como pendiente
+technical	normal	es	Intento cambiar la contraseña y la página da error
+other	low	en	hello?
+other	low	es	hola, tengo una pregunta
+billing	normal	en	Hi, I bought a dress last month, beautiful by the way, but I noticed the receipt shows a different price than the tag. Can someone look?
+delivery	normal	en	ok so my order... the app says it's out for delivery since monday. Monday! where is it
+technical	normal	en	cant checkout on mobile safari, the address field wont accept my postcode
+account	normal	en	I keep getting other people's order confirmation emails at my address
+returns	normal	en	Bought a coat, wore it once, the zip broke. Warranty or return?
+billing	urgent	en	URGENT payment of 1,299 debited and order cancelled automatically, I need that money for rent
+technical	normal	en	The size guide link goes to a page that doesn't exist
+delivery	low	en	Is Saturday delivery available in my area?
+account	low	en	Where can I see my past orders?
+returns	low	en	Can I return a gift without the receipt?
+other	low	en	Do you plan to open stores in Mexico?
+billing	normal	es	Pagué con transferencia hace cuatro días y el pedido sigue pendiente de pago
+delivery	urgent	es	Es un medicamento para mi madre y el paquete lleva tres días parado en el almacén
+returns	urgent	es	La silla para bebé llegó con una pieza rota, es peligroso usarla
+account	normal	es	Recibo correos de pedidos de otra persona en mi correo
+technical	normal	es	El enlace a la guía de tallas lleva a una página que no existe
+other	normal	es	Soy periodista y querría hablar con alguien de comunicación
+billing	normal	en	I was refunded but the refund went to an old card that's closed
+delivery	normal	en	Courier asks me to pay a customs fee, I thought taxes were included
+returns	normal	en	return window closes tomorrow and the return portal keeps failing
+account	normal	en	I changed my phone number and now I can't receive the login code
+technical	low	en	Product comparison feature would be nice, also the compare button is misaligned
+other	low	en	Love the new packaging, much less plastic. Keep it up
