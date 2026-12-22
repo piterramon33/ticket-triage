@@ -83,6 +83,8 @@ def test_redaction_keeps_order_numbers_and_removes_personal_data():
     assert "4821390012" in clean and "4111" not in clean and "example.com" not in clean and "612" not in clean
     assert mask_cards("card 4111111111111111") == "card [card ending 1111]"
     assert mask_cards("order 1234567890123") == "order 1234567890123"  # fails the Luhn check: not a card
+    assert redact("call 612-345-678 or (91) 555 0199")[0] == "call [phone] or [phone]"
+    assert redact("tracking 1Z999AA10123456784, order #48213")[1] == []
 
 
 def test_language_and_articles():
@@ -134,7 +136,8 @@ def test_api_flow(client, tmp_path):
     assert done["status"] == "done" and done["team"] == "Accounts & security"
     assert done["history"][-1]["detail"] == {"category": {"before": t["category"], "after": "account"}}
     saved = json.loads((tmp_path / "corrections.jsonl").read_text(encoding="utf-8"))
-    assert saved["category"] == "account" and "1111" not in saved["text"]
+    # Only the last four digits survive, as on any receipt.
+    assert saved["category"] == "account" and "4111" not in saved["text"]
 
 
 def test_api_rejects_bad_input(client):

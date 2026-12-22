@@ -49,7 +49,7 @@ def _pipeline() -> Pipeline:
         ("chars", TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 5), sublinear_tf=True, min_df=2)),
     ])
     return Pipeline([("features", features),
-                     ("model", LogisticRegression(C=10.0, class_weight="balanced", max_iter=3000))])
+                     ("model", LogisticRegression(alpha=0.1, class_weight="balanced", max_iter=3000))])
 
 
 def choose_threshold(probabilities: np.ndarray, correct: np.ndarray, target: float) -> float:

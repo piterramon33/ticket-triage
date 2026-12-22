@@ -1,0 +1,101 @@
+{
+  "target_accuracy": 0.95,
+  "threshold_chosen": 0.878,
+  "baseline_always_most_common": 0.179,
+  "cross_validation": {
+    "folds": 15,
+    "accuracy": {
+      "mean": 0.56,
+      "sd": 0.069
+    },
+    "macro_f1": {
+      "mean": 0.541,
+      "sd": 0.073
+    },
+    "routed_without_a_person": {
+      "mean": 0.084,
+      "sd": 0.075
+    },
+    "accuracy_when_routed_without_a_person": {
+      "mean": 0.773,
+      "sd": 0.287
+    },
+    "urgent_found_by_model_alone": {
+      "mean": 0.129,
+      "sd": 0.133
+    },
+    "urgent_found_with_rules": {
+      "mean": 0.88,
+      "sd": 0.147
+    },
+    "flagged_urgent_that_were_urgent": {
+      "mean": 0.727,
+      "sd": 0.189
+    }
+  },
+  "fresh": {
+    "tickets": 36,
+    "accuracy": 0.75,
+    "macro_f1": 0.74,
+    "routed_without_a_person": 0.0,
+    "accuracy_when_routed_without_a_person": null,
+    "urgent_tickets": 7,
+    "urgent_found_by_model_alone": 0.429,
+    "urgent_found_with_rules": 0.571,
+    "flagged_urgent_that_were_urgent": 0.8,
+    "mistakes": [
+      [
+        "The price in my confirmation email is higher than the one shown in the",
+        "billing",
+        "account"
+      ],
+      [
+        "No me ha llegado la factura del pedido de la semana pasada",
+        "billing",
+        "delivery"
+      ],
+      [
+        "Got refunded for the wrong item, I returned the shirt not the trousers",
+        "billing",
+        "returns"
+      ],
+      [
+        "Which courier do you use for Ireland?",
+        "delivery",
+        "other"
+      ],
+      [
+        "I'd like to swap these trainers for a size 9",
+        "returns",
+        "technical"
+      ],
+      [
+        "The kettle's handle snapped off and boiling water went everywhere, my ",
+        "returns",
+        "delivery"
+      ],
+      [
+        "¿Puedo devolver algo comprado en rebajas?",
+        "returns",
+        "other"
+      ],
+      [
+        "Reset link says it has expired every time I click it",
+        "account",
+        "delivery"
+      ],
+      [
+        "Nobody can pay right now, card payments fail for everyone in our offic",
+        "technical",
+        "billing"
+      ]
+    ],
+    "urgent_missed": [
+      "Me han cargado 400 euros y no reconozco esa compra",
+      "It's insulin supplies and the delivery failed twice, I need them by to",
+      "I'm getting login alerts from another country, I'm not travelling"
+    ]
+  },
+  "train_seconds": 26.27,
+  "ms_per_ticket": 197.92
+}

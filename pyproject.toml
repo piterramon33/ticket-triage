@@ -15,7 +15,7 @@ dependencies = [
     "fastapi>=0.115",
     "uvicorn>=0.30",
     "pydantic>=2.7",
-    "scikit-learn>=1.5",
+    "scikit-learn>=1.10",  # LogisticRegression(alpha=...)
 ]
 
 [project.optional-dependencies]
