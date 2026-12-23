@@ -9,7 +9,7 @@ description = "Support ticket triage: category and urgency with calibrated confi
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "piterramon33" }]
-requires-python = ">=3.11"
+requires-python = ">=3.12"  # scikit-learn 1.10 needs it
 keywords = ["support", "ticket-classification", "triage", "scikit-learn", "human-in-the-loop"]
 dependencies = [
     "fastapi>=0.115",

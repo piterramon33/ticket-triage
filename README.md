@@ -72,7 +72,7 @@ urgency model + rules (rules can only raise it) ────┤── urgent, or
 
 ## Quick start
 
-Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync --extra dev
